@@ -1,0 +1,28 @@
+.root {
+  position: relative;
+}
+.surface {
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.surface[data-dragging="true"] {
+  cursor: grabbing;
+}
+.surface:focus-visible {
+  outline: 2px solid var(--action);
+  outline-offset: 2px;
+}
+.hint {
+  position: absolute;
+  inset: auto 0 8px;
+  text-align: center;
+  font-size: 12px;
+  pointer-events: none;
+}
+.reset {
+  position: absolute;
+  inset: 8px 8px auto auto;
+}

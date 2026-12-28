@@ -1,0 +1,53 @@
+/* Contorno marcado com preenchimento chapado, usando as cores do tema. */
+.outline {
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.top {
+  fill: var(--surface);
+}
+.left {
+  fill: var(--selected);
+}
+.right {
+  fill: var(--rule);
+}
+.accentTop {
+  fill: var(--action);
+}
+.accentLeft {
+  fill: color-mix(in srgb, var(--action) 70%, var(--ink));
+}
+.accentRight {
+  fill: color-mix(in srgb, var(--action) 50%, var(--ink));
+}
+.grid {
+  fill: none;
+  stroke: color-mix(in srgb, var(--ink) 40%, transparent);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+.line {
+  fill: none;
+  stroke: var(--action);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.screen {
+  fill: var(--ink);
+}
+.glow {
+  fill: var(--action);
+}
+.glyph {
+  fill: none;
+  stroke: var(--paper);
+  stroke-width: 2;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}

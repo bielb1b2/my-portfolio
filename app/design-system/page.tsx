@@ -15,6 +15,7 @@ import {
   TextAaIcon,
 } from "@phosphor-icons/react";
 import { useState } from "react";
+import { IsometricDemo } from "@/components/design-system/IsometricDemo";
 
 const labels = {
   pt: {
@@ -265,6 +266,7 @@ export default function DesignSystem() {
           <Sample dark={swapped} language={language} />
           <Sample dark={!swapped} language={language} />
         </div>
+        <IsometricDemo />
       </div>
     </main>
   );

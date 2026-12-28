@@ -88,3 +88,19 @@ A TASK-005 usa parâmetros de busca para que cada seção e etapa tenha um ender
 
 Escolhemos o prefixo de rota (`/pt-BR`, `/en`) para os idiomas na TASK-006. É o padrão do `next-intl`, favorece SEO e gera links compartilháveis por idioma. A seção e a etapa continuam em parâmetros de busca.
 
+
+## Continuar com SVG (sem Three.js)
+
+Após a revisão da TASK-007.1, o usuário considerou usar Three.js para ter movimentação e zoom. Decidimos continuar com SVG: zoom e arrastar são possíveis alterando o `viewBox` ou uma transformação, o visual chapado e retrô com cores pelas variáveis dos temas é direto em SVG, e evitamos o peso e a complexidade do Three.js. Reavaliar se surgir a necessidade de girar a câmera livremente, muitos objetos ou modelos 3D mais ricos. Zoom e arrastar ficam para a TASK-007.3.
+
+## Cuidado com `max-w-*` e os tokens de espaçamento
+
+O tema do Tailwind define `--spacing-xs` a `--spacing-3xl` em `app/globals.css`. Por isso, classes como `max-w-md` e `max-w-xl` não usam a largura de contêiner padrão do Tailwind, e sim esses espaçamentos: `max-w-xl` gera `max-width: 24px` (confirmado no CSS compilado em `.next`). Na TASK-007.2, isso deixou a cena isométrica com 24 px de largura. Para larguras de contêiner, usar valores explícitos (por exemplo `max-w-[36rem]`) ou nomes que não colidem, como `max-w-7xl`.
+
+## Cena com arrastar, sem zoom e com peças de tamanho parecido
+
+Depois de ver as peças na demonstração, o usuário revisou a ideia de câmera: não haverá zoom nem rotação. O visitante poderá apenas arrastar a cena (TASK-007.5), e as peças dentro da grade terão tamanhos parecidos para ficarem legíveis na mesma escala. Escolhemos uma variação leve de altura, até cerca de 1,4 (cubo 1,0 como referência), mantendo todas na base de uma célula (TASK-007.4). Isso substitui a decisão anterior de "sem controles de câmera para o visitante" apenas quanto ao arrastar; a perspectiva continua fixa. A mensagem de decisão sobre o zoom registrada acima, na seção sobre continuar com SVG, deixa de se aplicar.
+
+## Peças SVG são exemplos
+
+Servidor, terminal, bloco, plataforma e conexão (TASK-007 a 007.5) são peças de exemplo que validam a projeção, a grade e as interações. Cada página e cena do portfólio provavelmente vai precisar de peças novas. As bases (`lib/isometric/`, `Block`, `Platform`, `Connection`, `IsoGrid`, `IsoCanvas` e `Pannable`) são o que se reaproveita, e novas peças devem ser criadas a partir delas, com alturas parecidas e base de uma célula.

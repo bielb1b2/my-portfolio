@@ -20,7 +20,12 @@
 - [x] [TASK-005](tasks/TASK-005.md) — Implementar a navegação.
 - [x] [TASK-006](tasks/TASK-006.md) — Configurar os idiomas.
 - [x] [TASK-006.1](tasks/TASK-006.1.md) — Reorganizar o código.
-- [ ] TASK-007 — Criar componentes SVG.
+- [x] [TASK-007](tasks/TASK-007.md) — Criar componentes SVG.
+- [x] [TASK-007.1](tasks/TASK-007.1.md) — Alinhar as peças SVG à grade.
+- [x] [TASK-007.2](tasks/TASK-007.2.md) — Corrigir o tamanho da cena SVG e a visibilidade da grade.
+- [x] [TASK-007.3](tasks/TASK-007.3.md) — Corrigir a composição da cena de demonstração.
+- [x] [TASK-007.4](tasks/TASK-007.4.md) — Uniformizar as alturas das peças SVG.
+- [x] [TASK-007.5](tasks/TASK-007.5.md) — Arrastar a cena SVG, sem zoom.
 - [ ] TASK-008 — Coordenar animações com GSAP.
 - [ ] TASK-009 — Montar a cena inicial.
 
