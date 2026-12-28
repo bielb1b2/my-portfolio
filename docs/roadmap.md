@@ -18,7 +18,8 @@
 - [x] [TASK-003](tasks/TASK-003.md) — Revisar a demonstração do sistema de design com o usuário.
 - [x] [TASK-004](tasks/TASK-004.md) — Layout principal aprovado.
 - [x] [TASK-005](tasks/TASK-005.md) — Implementar a navegação.
-- [ ] TASK-006 — Configurar os idiomas.
+- [x] [TASK-006](tasks/TASK-006.md) — Configurar os idiomas.
+- [x] [TASK-006.1](tasks/TASK-006.1.md) — Reorganizar o código.
 - [ ] TASK-007 — Criar componentes SVG.
 - [ ] TASK-008 — Coordenar animações com GSAP.
 - [ ] TASK-009 — Montar a cena inicial.

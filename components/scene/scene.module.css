@@ -1,0 +1,31 @@
+.scene {
+  flex: 1;
+  min-height: clamp(310px, 46dvh, 560px);
+  display: grid;
+  place-items: center;
+  container-type: inline-size;
+  border-radius: 6px;
+  border: 1px solid var(--rule);
+  padding: 16px;
+  background-color: color-mix(in srgb, var(--surface) 40%, var(--paper));
+}
+.terminal {
+  width: min(100%, 460px);
+  background-color: var(--surface);
+  border: 1.5px solid var(--ink);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+.name {
+  font-size: clamp(1.7rem, 10cqw, 3.5rem);
+  line-height: 1.15;
+  font-weight: bold;
+  letter-spacing: -0.065em;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 768px) {
+  .scene {
+    padding: 24px;
+  }
+}

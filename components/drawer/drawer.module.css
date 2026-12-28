@@ -1,0 +1,15 @@
+.drawer {
+  background: var(--surface);
+  color: var(--ink);
+  width: min(296px, 92vw);
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  border-right: 1px solid var(--rule);
+}
+.drawer::backdrop {
+  background: rgb(16 24 39 / 45%);
+}
+body:has(.drawer[open]) {
+  overflow: hidden;
+}

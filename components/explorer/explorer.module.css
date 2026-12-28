@@ -1,0 +1,31 @@
+.explorer {
+  padding: 20px 12px;
+}
+.entry {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  min-height: 44px;
+  border-radius: 6px;
+}
+.entry a {
+  flex: 1;
+  min-height: inherit;
+}
+.entry[data-current="true"] {
+  background: var(--selected);
+  box-shadow: inset 3px 0 var(--action);
+  font-weight: bold;
+}
+.project {
+  margin-left: 24px;
+  font-size: 12px;
+  border-left: 1px solid var(--rule);
+  min-height: 44px;
+}
+@media (min-width: 768px) {
+  .entry,
+  .project {
+    min-height: 36px;
+  }
+}

@@ -1,0 +1,37 @@
+.bar {
+  position: fixed;
+  inset: 0 0 auto;
+  height: var(--bar-height);
+  z-index: 1;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-inline: 8px;
+}
+.cursor {
+  color: var(--action);
+  animation: blink 1.5s ease-in-out infinite;
+}
+@keyframes blink {
+  0%,
+  30%,
+  100% {
+    opacity: 1;
+  }
+  65% {
+    opacity: 0.12;
+  }
+}
+@media (min-width: 768px) {
+  .bar {
+    padding-inline: 20px;
+    gap: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    animation: none;
+  }
+}

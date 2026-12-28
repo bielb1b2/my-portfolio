@@ -1,0 +1,15 @@
+.context {
+  background-color: var(--surface);
+  padding: 24px;
+  line-height: 1.8;
+  font-size: 14px;
+  border-top: 1px solid var(--rule);
+}
+@media (min-width: 768px) {
+  .context {
+    flex: 0 0 320px;
+    border-top: none;
+    border-left: 1px solid var(--rule);
+    overflow-y: auto;
+  }
+}

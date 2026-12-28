@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Meu portfólio"
+  },
+  "ui": {
+    "explorerLabel": "Seções do portfólio",
+    "explorer": "Explorador",
+    "closeMenu": "Fechar menu",
+    "openMenu": "Abrir menu",
+    "menu": "Menu",
+    "underConstruction": "Em construção",
+    "collapseProjects": "Recolher Projetos",
+    "expandProjects": "Expandir Projetos",
+    "thisPortfolio": "Este portfólio",
+    "stepsLabel": "Etapas desta seção",
+    "inThisSection": "Nesta seção",
+    "stepOf": "Etapa {current} de {total}",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "enableLight": "Ativar tema claro",
+    "enableDark": "Ativar tema escuro",
+    "collapsePanel": "Recolher painel",
+    "openPanel": "Abrir painel",
+    "stepDetails": "Detalhes da etapa",
+    "portfolio": "Portfólio",
+    "step": "Etapa {number}",
+    "section": "Seção",
+    "language": "Idioma",
+    "switchTo": "Mudar para inglês"
+  },
+  "sections": {
+    "home": {
+      "name": "Início",
+      "command": "whoami",
+      "title": "Gabriel.dev",
+      "subtitle": "Engenheiro de Software — Backend",
+      "heading": "Olá, sou o Gabriel.",
+      "description": "Sou engenheiro de software com foco em backend. Aqui reúno meus projetos, as tecnologias que uso e um pouco da minha trajetória.",
+      "note": {
+        "title": "Sobre este portfólio",
+        "body": "Também uso este site para estudar programação com agentes. Planejo cada tarefa com um agente e acompanho a implementação feita por outro."
+      }
+    },
+    "projects": {
+      "name": "Projetos",
+      "steps": {
+        "overview": {
+          "name": "Visão geral",
+          "command": "cat README.md",
+          "title": "Este portfólio",
+          "subtitle": "Visão geral",
+          "heading": "Um portfólio interativo",
+          "description": "Este site reúne meus projetos e conhecimentos em uma interface inspirada em um explorador de arquivos.",
+          "note": {
+            "title": "Como explorar",
+            "body": "Escolha uma seção pelo menu ou avance para descobrir como construí o portfólio."
+          }
+        },
+        "implementation": {
+          "name": "Como foi feito",
+          "command": "cat package.json",
+          "title": "Este portfólio",
+          "subtitle": "Como foi feito",
+          "heading": "Programação com agentes",
+          "description": "Discuto uma tarefa com o Planner e aprovo o escopo antes de o Executor escrever o código. Depois, o Planner revisa a entrega.",
+          "note": {
+            "title": "Ferramentas",
+            "body": "O site usa Next.js, TypeScript e Tailwind CSS. O Biome verifica o código e a formatação."
+          }
+        }
+      }
+    },
+    "about": {
+      "name": "Sobre mim",
+      "command": "cat perfil.md",
+      "title": "Sobre mim",
+      "subtitle": "Gabriel · Engenheiro de Software",
+      "heading": "Meu foco",
+      "description": "Trabalho com backend e estou estudando programação com agentes no Codex CLI. Este portfólio é meu projeto de aprendizado."
+    },
+    "experience": {
+      "name": "Experiência",
+      "command": "cat experiencia.md",
+      "title": "Experiência",
+      "subtitle": "Conteúdo em preparação",
+      "heading": "Trajetória profissional",
+      "description": "Esta seção ainda está em preparação. Enquanto isso, você pode consultar meu perfil no LinkedIn."
+    },
+    "technologies": {
+      "name": "Tecnologias",
+      "command": "pnpm list",
+      "title": "Tecnologias",
+      "subtitle": "Next.js · React · TypeScript · Tailwind CSS",
+      "heading": "Neste projeto",
+      "description": "Uso React com Next.js para construir a interface, TypeScript para conferir os tipos e Tailwind CSS para aplicar o sistema visual.",
+      "note": {
+        "title": "Qualidade do código",
+        "body": "O Biome organiza os imports, formata os arquivos e verifica as regras de lint."
+      }
+    },
+    "blog": {
+      "name": "Blog",
+      "command": "ls artigos/",
+      "title": "Blog",
+      "subtitle": "Em construção",
+      "heading": "Em construção",
+      "description": "Ainda não publiquei artigos. Você pode conhecer o processo de desenvolvimento deste portfólio na seção Projetos."
+    },
+    "contact": {
+      "name": "Contato",
+      "command": "cat contato.md",
+      "title": "Contato",
+      "subtitle": "GitHub e LinkedIn",
+      "heading": "Vamos conversar?",
+      "description": "Você pode me encontrar no LinkedIn ou acompanhar meus projetos no GitHub."
+    }
+  }
+}

@@ -1,0 +1,50 @@
+.timeline {
+  display: flex;
+  overflow-x: auto;
+  font-size: 0.75rem;
+  padding: 4px;
+}
+.timeline li {
+  flex: 1 0 auto;
+  min-width: 108px;
+  display: grid;
+  justify-items: center;
+  position: relative;
+}
+.timeline li a {
+  flex-direction: column;
+  position: relative;
+  padding: 0 4px 4px;
+}
+.timeline li::before {
+  content: "";
+  position: absolute;
+  inset: 12px 0 auto;
+  height: 1px;
+  background: var(--rule);
+}
+.timeline li:first-child::before {
+  left: 50%;
+}
+.timeline li:last-child::before {
+  right: 50%;
+}
+.timeline span {
+  display: grid;
+  position: relative;
+  place-items: center;
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink);
+  background: var(--surface);
+}
+.timeline [aria-current] {
+  color: var(--action);
+  font-weight: 700;
+}
+.timeline [aria-current] span {
+  background: var(--action);
+  border-color: var(--action);
+  color: var(--paper);
+}

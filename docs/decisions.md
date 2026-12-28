@@ -80,10 +80,11 @@ A sidebar seleciona a seção. A timeline abaixo da cena permite explorar as eta
 
 Para preservar espaço para a cena, usamos três colunas a partir de 1280 px e recolhemos o menu entre 768 e 1279 px. Abaixo de 768 px, o menu sobreposto reúne navegação e redes sociais, e o painel de detalhes fica abaixo da cena e da timeline.
 
-## Modelos por papel
-
-O projeto adota GPT-6.2 Sol Low como padrão para o Planner. O Executor mantém GPT-6.3 Astra Low para avaliar a mudança no planejamento sem trocar o modelo de implementação.
-
 ## Navegação e endereços
 
 A TASK-005 usa parâmetros de busca para que cada seção e etapa tenha um endereço compartilhável e participe do histórico do navegador. A página inicial permanece em `/`. Somente Projetos mostra a timeline nesta fase, com etapas sobre este portfólio. As outras seções ganham etapas quando houver conteúdo real.
+
+## Idioma na URL
+
+Escolhemos o prefixo de rota (`/pt-BR`, `/en`) para os idiomas na TASK-006. É o padrão do `next-intl`, favorece SEO e gera links compartilháveis por idioma. A seção e a etapa continuam em parâmetros de busca.
+
